@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050713">
+<title>مؤسسة حيدر وتوت | GoldHEN</title>
+<style>
+:root{--blue:#087cff;--cyan:#21d7ff;--gold:#ffca28;--bg:#050713;--panel:#0b1430}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#10275a 0,#050713 48%);color:#fff;font-family:Tahoma,Arial,sans-serif}
+header{padding:14px 18px;text-align:center;background:#03040a;border-bottom:1px solid #155bcb;position:sticky;top:0;z-index:3}
+header strong{color:var(--gold);letter-spacing:1px}.wrap{max-width:1050px;margin:auto;padding:18px}
+.hero{border:1px solid #087cff;border-radius:18px;overflow:hidden;box-shadow:0 0 24px #006dff66;margin:12px 0 22px}
+.hero img{display:block;width:100%;height:auto}
+h1{text-align:center;color:var(--gold);font-size:clamp(24px,5vw,42px);margin:24px 0 8px;text-shadow:0 0 14px #ffb30066}
+.sub{text-align:center;color:#cde6ff;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:linear-gradient(145deg,#101d40,#070b19);border:1px solid #087cff;border-radius:15px;padding:18px;text-align:center;box-shadow:0 0 14px #006dff33}
+.card .ico{font-size:32px}.card h2{font-size:19px;color:var(--cyan);margin:9px 0}.card p{color:#d7e3f7;line-height:1.8;margin:0}
+.device{margin-top:22px;padding:20px;background:#090f24;border:1px solid #245fbd;border-radius:16px}
+.device h2{text-align:center;color:var(--gold);margin-top:0}
+select,button{font:inherit;border-radius:10px;padding:12px;border:1px solid #287dff;background:#080e20;color:white}
+select{width:100%;margin:7px 0 12px}
+button{cursor:pointer;background:linear-gradient(90deg,#075bda,#04a9ef);font-weight:bold;width:100%}
+.note{font-size:13px;color:#aebed8;line-height:1.8;margin-top:12px}
+footer{text-align:center;padding:24px 12px;color:#b9c9e4}
+a{color:#61d9ff}
+</style>
+</head>
+<body>
+<header><strong>مؤسسة حيدر وتوت للألعاب الإلكترونية</strong></header>
+<main class="wrap">
+<section class="hero"><img src="assets/haider-watout-banner.png" alt="مؤسسة حيدر وتوت للألعاب الإلكترونية"></section>
+<h1>مرحباً بكم في GoldHEN Host</h1>
+<p class="sub">خدمات الألعاب الإلكترونية وصيانة أجهزة البلايستيشن والإكس بوكس</p>
+<section class="grid">
+<div class="card"><div class="ico">🎮</div><h2>أجهزة PlayStation</h2><p>معلومات وخدمات أجهزة البلايستيشن.</p></div>
+<div class="card"><div class="ico">🛠️</div><h2>صيانة الجوستكات</h2><p>صيانة وتصليح أيدي التحكم لمختلف الأجهزة.</p></div>
+<div class="card"><div class="ico">🕹️</div><h2>خدمات Xbox</h2><p>خدمات ألعاب وصيانة أجهزة الإكس بوكس.</p></div>
+<div class="card"><div class="ico">⚙️</div><h2>تحديثات الأجهزة</h2><p>معلومات حول الإصدارات والتوافق.</p></div>
+</section>
+<section class="device">
+<h2>اختيار جهاز PS4</h2>
+<label for="model">نوع الجهاز</label>
+<select id="model"><option>PS4 Fat</option><option>PS4 Slim</option><option>PS4 Pro</option></select>
+<label for="fw">إصدار النظام</label>
+<select id="fw"><option>11.00</option><option>إصدار آخر — تحقق من التوافق أولاً</option></select>
+<button type="button" id="check">عرض معلومات التوافق</button>
+<p id="result" class="note" aria-live="polite">اختر جهازك وإصدار النظام ثم اضغط الزر.</p>
+<p class="note">تنبيه: هذه نسخة واجهة تعريفية فقط؛ أزرار تشغيل الاستغلال أو تحميل GoldHEN غير مضافة. يلزم ربط ملفات الاستضافة الرسمية والتحقق من توافقها قبل اعتبار الصفحة GoldHEN Host فعلياً.</p>
+</section>
+</main>
+<footer>العراق – بابل | مؤسسة حيدر وتوت للألعاب الإلكترونية</footer>
+<script>
+document.getElementById('check').addEventListener('click',()=>{
+ const model=document.getElementById('model').value;
+ const fw=document.getElementById('fw').value;
+ document.getElementById('result').textContent =
+ fw==='11.00' ? `تم اختيار ${model} بنظام 11.00. تحقق من متطلبات GoldHEN الرسمية قبل الاستخدام.` :
+ `تم اختيار ${model}. يلزم التأكد من توافق إصدار النظام من المصدر الرسمي.`;
+});
+</script>
+</body>
+</html>
